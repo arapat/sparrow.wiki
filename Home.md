@@ -1,4 +1,12 @@
-# Development
+# Repositories
+
+We use 3 repositories for running experiments on Sparrow.
+
+1. Sparrow source code: this repository
+2. Scripts for setting up a cluster for running sparrow, including installing and compiling packages, downloading data: [sparrow-scripts](https://github.com/arapat/sparrow-scripts)
+3. Experiment configurations and analysis: [sparrow-experiments](https://github.com/arapat/sparrow-experiments).
+
+# Development and Experiments
 
 1. Lauch a cluster
 
@@ -11,7 +19,7 @@ The instances could be launched manually, or using [aws-jupyter](https://github.
 
 2. Initial the setup
 
-Using the tools at https://github.com/arapat/sparrow-scripts.
+Using the scripts in [sparrow-scripts](https://github.com/arapat/sparrow-scripts).
 
 3. Select which experiment to run
 
