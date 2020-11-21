@@ -2,7 +2,7 @@
 
 We use 3 repositories for running experiments on Sparrow.
 
-1. Sparrow source code: this repository
+1. Sparrow source code: [this repository](https://github.com/arapat/sparrow)
 2. Scripts for setting up a cluster for running sparrow, including installing and compiling packages, downloading data: [sparrow-scripts](https://github.com/arapat/sparrow-scripts)
 3. Experiment configurations and analysis: [sparrow-experiments](https://github.com/arapat/sparrow-experiments).
 
