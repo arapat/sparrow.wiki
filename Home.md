@@ -1,3 +1,7 @@
+# Current implementation details
+
+Please see https://www.overleaf.com/project/5f514f9b8a52490001e012b1.
+
 # Repositories
 
 We use 3 repositories for running experiments on Sparrow.
