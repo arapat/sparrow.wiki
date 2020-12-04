@@ -1,6 +1,6 @@
-# Current implementation details
+# Write-up on current implementation and existing issues
 
-Please see https://www.overleaf.com/project/5f514f9b8a52490001e012b1.
+https://www.overleaf.com/project/5f514f9b8a52490001e012b1.
 
 # Repositories
 
