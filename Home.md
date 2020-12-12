@@ -38,3 +38,5 @@ Set up environment variables for debugging
 export RUST_BACKTRACE=1
 export RUST_LOG="sparrow=debug,tmsn=debug"
 ```
+
+With these variable sets, Sparrow prints logs to stderr.
