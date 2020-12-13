@@ -2,7 +2,7 @@
 
 https://www.overleaf.com/project/5f514f9b8a52490001e012b1
 
-Or on GitHub: https://github.com/arapat/sysml18
+Or on GitHub: https://github.com/arapat/sparrow-writeup
 
 # Repositories
 
