@@ -1,6 +1,6 @@
 # Write-up on current implementation and existing issues
 
-https://www.overleaf.com/project/5f514f9b8a52490001e012b1
+https://www.overleaf.com/read/dkxxtvdtzdwb
 
 Or on GitHub: https://github.com/arapat/sparrow-writeup
 
